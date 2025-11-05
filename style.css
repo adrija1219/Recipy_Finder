@@ -1,0 +1,94 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+
+}
+h2, p{
+    color:rgb(243, 238, 230);
+    position: top;
+}
+body{
+    width: 100%;
+    min-height:100vh;
+    background: azure;
+}
+header{
+    height: 70px;
+    width: 100%;
+    background:#8A784E;
+    color:rgb(248, 245, 245);
+    display: flex;
+    align-items:center;
+}
+
+.container{
+    width:80%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+}
+nav ul li{
+    list-style: none;
+    display: inline;
+    margin-right: 20px;
+    font-weight: 1000;
+    margin-right: 20px;
+    font-size: large;
+    
+}
+.logo{
+    font-size: 70px;
+}
+.hero{
+    width:100%;
+    height: auto;
+    background: url(Images/food_bckground.png);
+    background-repeat: no-repeat;
+    background-position:center bottom;
+    background-size: cover;
+    text-align: center;
+    padding:110px 0 ;
+}
+.hero h2{
+    font-size: 40px;
+    margin-bottom: 5px;
+}
+.hero p{
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+.search-box{
+    max-width: 550px;
+    margin: 15px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: rgb(22, 10, 10);
+    border-width: 50px;
+}
+.search-box input{
+    width:70%;
+    padding: 10px;
+    outline: none;
+    border:0;
+    border-radius: 5px 0 0;
+    font-size: 1rem;
+}
+.search-box button{
+    
+    padding: 10px 20px;
+    outline: none;
+    border:0;
+    border-radius: 5px 0 0 5px;
+    font-size: 1rem;
+    background: crimson;
+    color:azure;
+    cursor: pointer;
+    border:1px solid red;
+}
+.recipe-card{
+    color: black;
+}
