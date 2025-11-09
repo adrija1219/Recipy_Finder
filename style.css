@@ -175,6 +175,10 @@ footer{
     cursor:pointer;
     display:block;
 }
+.recipe-card a:hover{
+    background-color:crimson;
+    box-shadow: 0 0 2px;
+}
 @media only screen and (min-width: 768px){
       .menu-icon{
         display:none
@@ -190,4 +194,84 @@ footer{
       .hero p{
         font-size:15px;
       }
+}
+
+
+.modal-backdrop {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place even when scrolling */
+    z-index: 1000; /* Sit on top of everything */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent black */
+    
+    /* Used to center the modal content */
+    justify-content: center;
+    align-items: center;
+}
+
+
+.modal-content {
+    background-color: white;
+    color:rgb(24, 15, 15);
+    padding: 30px;
+    border-radius: 8px;
+    width: 80%;
+    max-width: 600px;
+    position: relative; /* So we can position the close button */
+    max-height: 80vh;  /* Makes it scrollable if content is too long */
+    overflow-y: auto;
+}
+
+/* The close button (the "x") */
+.modal-close {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 30px;
+    font-weight: bold;
+    color: #868181;
+    cursor: pointer;
+}
+
+.modal-close:hover {
+    color: black;
+}
+
+/* Styles for the content inside the modal */
+#modal-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+#modal-ingredients{
+    color:black;
+    list-style-position: circle;
+    padding: 0px;
+    list-style: none;
+
+}
+#modal-ingredients li:hover {
+    background-color: transparent;
+    color: rgb(26, 25, 25);
+    font-family: sans-serif;
+}
+#modal-instructions{
+    color:black;
+    font-family: sans-serif;
+    list-style-type: decimal;
+    padding-left: 20px;
+}
+#modal-instructions li:hover {
+    background-color: transparent;
+    color: black;
+}
+#modal-title{
+    color: black;
+
 }
